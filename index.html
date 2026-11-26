@@ -1,49 +1,8 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#111a19">
-  <meta name="description" content="Monkey Mind — a retro arcade platformer. Dodge the brain barrage and keep your cool.">
-  <title>MONKEY MIND — Arcade</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="game.js" defer></script>
-</head>
-<body>
-  <main class="shell">
-    <header class="masthead">
-      <div class="brand"><span class="brand-mark" aria-hidden="true">M</span><div><span class="eyebrow">TIN CAN ARCADE / 001</span><h1>MONKEY<span> MIND</span></h1></div></div>
-      <div class="header-actions"><button id="sound" class="utility" type="button" aria-pressed="true" title="Toggle sound">SOUND <span id="sound-state">ON</span></button><button id="pause" class="utility" type="button" disabled>PAUSE <span>P</span></button></div>
-    </header>
-    <section class="cabinet" aria-label="Monkey Mind arcade game">
-      <div class="hud" aria-live="off">
-        <div class="metric"><span>SCORE</span><strong id="score">00000</strong></div>
-        <div class="metric"><span>BEST</span><strong id="best">00000</strong></div>
-        <div class="metric wave"><span>LEVEL</span><strong id="level">01</strong></div>
-        <div class="metric health"><span>COMPOSURE</span><div id="hearts" aria-label="3 lives remaining"><i></i><i></i><i></i></div></div>
-      </div>
-      <div class="screen" id="screen">
-        <canvas id="game" width="960" height="540" aria-label="Pixel art jungle. Move the monkey left and right and jump over attacks." tabindex="0"></canvas>
-        <div class="scanlines" aria-hidden="true"></div>
-        <div class="overlay" id="overlay">
-          <div class="overlay-panel">
-            <span class="eyebrow overlay-kicker" id="kicker">INSERT COIN / FREE PLAY</span>
-            <h2 id="overlay-title">MONKEY<br><em>MIND.</em></h2>
-            <p id="overlay-copy">One monkey. One very loud rival.<br>Dodge flying brains, verbal chaos and jungle obstacles.</p>
-            <div class="attack-key" id="attack-key"><span><b class="brain-icon">✿</b> BRAINS</span><span><b>#!?</b> CURSES</span><span><b>~!</b> GIBBERISH</span></div>
-            <button id="action" type="button" class="primary">START GAME <span>↗</span></button>
-            <small id="overlay-hint">ENTER TO START · SPACE TO JUMP</small>
-          </div>
-        </div>
-      </div>
-      <div class="statusbar"><span><i class="status-dot"></i> <span id="status">READY TO PLAY</span></span><span>ENDLESS / HIGH SCORE</span></div>
-    </section>
-    <section class="controls" aria-label="Game controls">
-      <div class="control-text"><span class="eyebrow">HOW TO PLAY</span><p>Stay calm. Jump the chaos. Collect bananas for bonus points.</p></div>
-      <div class="keyboard"><span><kbd>←</kbd><kbd>→</kbd> MOVE</span><span><kbd>SPACE</kbd> JUMP</span><span><kbd>P</kbd> PAUSE</span><span><kbd>R</kbd> RESTART</span></div>
-      <div class="touch"><div class="touch-move"><button type="button" data-control="left" aria-label="Move left">←</button><button type="button" data-control="right" aria-label="Move right">→</button></div><button type="button" data-control="jump" class="touch-jump" aria-label="Jump">↑ JUMP</button></div>
-    </section>
-    <footer><span>MONKEY MIND © 2026 · ORIGINAL BROWSER ARCADE</span><span>NO DOWNLOADS. JUST PLAY.</span></footer>
-  </main>
-</body>
-</html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#11151c"><title>MONKEY MIND II — The Rescue</title><link rel="stylesheet" href="style.css"><script defer src="game.js"></script></head>
+<body><main class="shell"><header class="mast"><div class="brand"><span class="mark">M<span>²</span></span><div><div class="eyebrow">INDEPENDENT ARCADE / 002</div><h1>MONKEY MIND<span> II</span></h1></div></div><div class="head-actions"><button id="sound" aria-label="Toggle sound">♪ SOUND ON</button><button id="pause" aria-label="Pause game">Ⅱ PAUSE</button></div></header>
+<section class="cabinet" aria-label="Monkey Mind game"><div class="hud"><div class="stat"><span>AINAN / VITALITY</span><div id="hearts" class="hearts">♥ ♥ ♥ ♥ ♥</div></div><div class="stat mission"><span id="chapter">00 / PROLOGUE</span><strong id="objective">THE LAST SUNSET</strong></div><div class="stat ammo"><span>BANANA AMMO</span><strong id="ammo">06</strong></div><div class="stat charge"><span>ULTIMATE <b id="chargeText">0%</b></span><div class="meter"><i id="chargeBar"></i></div></div></div>
+<div class="screen" id="screen"><canvas id="game" width="960" height="480" aria-label="2D action platformer"></canvas><div class="scan"></div><div class="bossHud" id="bossHud" hidden><div><span id="bossName">MALIHA</span><span id="bossPhase">PHASE 01</span></div><div class="bossMeter"><i id="bossBar"></i></div></div><div class="toast" id="toast" aria-live="polite"></div><div class="overlay" id="overlay"><div class="menu"><span class="overline" id="menuTag">A PIXEL ADVENTURE / VOL. 02</span><h2 id="menuTitle">THE<br><em>RESCUE.</em></h2><p id="menuText">One sunset. One stolen moment. One absurdly dangerous banana.</p><button class="primary" id="play">START STORY <span>↗</span></button><button class="secondary" id="skip" hidden>SKIP CUTSCENE</button><small id="menuNote">HEADPHONES RECOMMENDED · SOLO CAMPAIGN</small></div></div></div>
+<div class="bottomline"><span><i class="live"></i> ARCADE SYSTEM ONLINE</span><span id="score">SCORE 000000</span><span id="best">BEST 000000</span></div></section>
+<section class="controls" aria-label="Game controls"><div class="move"><button data-key="left" aria-label="Move left">◀<small>A / ←</small></button><button data-key="right" aria-label="Move right">▶<small>D / →</small></button><button data-key="jump" class="jump" aria-label="Jump">↑<small>SPACE</small></button></div><div class="combat"><button data-key="punch" aria-label="Punch">PUNCH<small>Z</small></button><button data-key="slash" aria-label="Slash">SLASH<small>X</small></button><button data-key="shoot" aria-label="Fire banana">BANANA<small>C</small></button><button data-key="ultimate" class="ult" aria-label="Ultimate banana">ULTIMATE<small>V</small></button></div></section>
+<footer><div><span class="eyebrow">THE MISSION</span><p>Rescue Jennifer. Collect 12 bananas to unlock the mini-boss. Fill the ultimate meter to unleash a giant banana.</p></div><button id="restart">↻ RESTART STORY</button></footer></main></body></html>
